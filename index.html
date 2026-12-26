@@ -63,6 +63,8 @@
 
           <h2 id="-news">News</h2>
           <ul class="news-list">
+            <li><em>2026.12</em>: GAD, LongForcing, OneLA, and VideoArtGS were accepted at ICLR 2027.</li>
+            <li><em>2026.12</em>: We released the ABot-World-0.5 technical report on physical reasoning in interactive world models.</li>
             <li><em>2026.10</em>: GAD, LongForcing, and OneLA were released as preprints, covering consistent video generation, long-horizon world rollout, and shared latent actions for world models.</li>
             <li><em>2026.10</em>: DecomVoxel was released as a SIGGRAPH Asia 2026 Journal Track (TOG) paper on decompositional scene reconstruction with 3D-native priors.</li>
             <li><em>2026.07</em>: ABot-World-0 was released as a real-time interactive world model running on a single desktop GPU.</li>
@@ -72,28 +74,23 @@
           </ul>
 
           <h2 id="-preprints">Preprints</h2>
-          <div class="paper-box paper-box-highlight">
+          <div class="paper-box">
             <div class="paper-box-image">
               <div>
-                <div class="badge bg-muted">arXiv 2026</div>
-                <img src="assets/images/gad.webp" alt="GAD video generation comparison">
+                <div class="badge bg-muted">Tech Report 2026</div>
+                <img src="https://amap-cvlab.github.io/ABot-World/assets/world-05/launch.webp" alt="ABot-World-0.5 preview">
               </div>
             </div>
             <div class="paper-box-text">
-              <p><strong>GAD: Geometry Attention Distillation for Consistent Video Generation</strong><br>
-                <strong>Junfeng Ni*</strong>,
-                Ziyu Zhu*,
-                Fan Jiang*<sup>✉</sup>,
-                <a href="https://yuliu-ly.github.io/" target="_blank" rel="noopener">Yu Liu</a>,
-                Chiyu Wang, Jiawei Zhang, Zhaoxu Sun, Mu Xu,
-                <a href="https://siyuanhuang.com/" target="_blank" rel="noopener">Siyuan Huang<sup>✉</sup></a>,
-                <a href="https://yixchen.github.io/" target="_blank" rel="noopener">Yixin Chen<sup>✉</sup></a>
+              <p><strong>ABot-World-0.5: Reliable Physical Intelligence via Scaling</strong><br>
+                ABot-World Team (<strong>Junfeng Ni</strong>, Contributor)
               </p>
-              <p><a href="https://fantasy-amap.github.io/GAD/" target="_blank" rel="noopener"><strong>Project</strong></a> /
-                <a href="https://arxiv.org/abs/2610.18779" target="_blank" rel="noopener"><strong>Paper</strong></a> /
-                <a href="https://github.com/Fantasy-AMAP/GAD" target="_blank" rel="noopener"><strong>Code</strong></a>
+              <p><a href="https://amap-cvlab.github.io/ABot-World/" target="_blank" rel="noopener"><strong>Project</strong></a> /
+                <a href="https://arxiv.org/abs/2612.05986" target="_blank" rel="noopener"><strong>Paper</strong></a> /
+                <a href="https://github.com/amap-cvlab/ABot-World" target="_blank" rel="noopener"><strong>Code</strong></a> /
+                <a href="https://huggingface.co/acvlab/ABot-World-0-5-5B-Iris" target="_blank" rel="noopener"><strong>Model</strong></a>
               </p>
-              <p>Distills geometric correspondences into video attention to improve scene and object consistency without adding inference modules.</p>
+              <p>Studies how larger models and more interaction data help world models predict the physical consequences of actions.</p>
             </div>
           </div>
 
@@ -108,7 +105,7 @@
               <p><strong>ABot-World-0: Infinite Interactive World Rollout on a Single Desktop GPU</strong><br>
                 ABot-World Team (<strong>Junfeng Ni</strong>, Contributor)
               </p>
-              <p><a href="https://amap-cvlab.github.io/ABot-World/" target="_blank" rel="noopener"><strong>Project</strong></a> /
+              <p><a href="https://amap-cvlab.github.io/ABot-World/abot-world-0.html" target="_blank" rel="noopener"><strong>Project</strong></a> /
                 <a href="https://arxiv.org/abs/2607.19191" target="_blank" rel="noopener"><strong>Paper</strong></a> /
                 <a href="https://github.com/amap-cvlab/ABot-World" target="_blank" rel="noopener"><strong>Code</strong></a> /
                 <a href="https://huggingface.co/acvlab/ABot-World-0-5B-LF" target="_blank" rel="noopener"><strong>Model</strong></a>
@@ -117,20 +114,64 @@
             </div>
           </div>
 
+          <h2 id="-publications">Publications</h2>
+
+          <div class="paper-box paper-box-highlight">
+            <div class="paper-box-image">
+              <div class="gad-comparison paper-media">
+                <div class="badge bg-danger">ICLR 2027</div>
+                <img class="paper-image" width="640" height="464" src="assets/images/gad-comparison.webp"
+                     alt="Wan on the left and GAD on the right. White sculpture above, moving game character below.">
+                <video hidden muted loop playsinline preload="none" src="assets/images/gad-comparison.mp4"
+                       aria-hidden="true"></video>
+                <span class="gad-label gad-top">Wan</span>
+                <span class="gad-label gad-top gad-ours">GAD</span>
+                <span class="gad-label">Wan</span>
+                <span class="gad-label gad-ours">GAD</span>
+              </div>
+            </div>
+            <div class="paper-box-text">
+              <p><strong>GAD: Geometry Attention Distillation for Consistent Video Generation</strong><br>
+                <strong>Junfeng Ni*</strong>,
+                <a href="https://zhuziyu-edward.github.io/personal-page/" target="_blank" rel="noopener">Ziyu Zhu*</a>,
+                <a href="https://frankjiang.github.io/" target="_blank" rel="noopener">Fan Jiang*<sup>✉</sup></a>,
+                <a href="https://yuliu-ly.github.io/" target="_blank" rel="noopener">Yu Liu</a>,
+                <a href="https://scholar.google.com/citations?user=vsc_EroAAAAJ&amp;hl=en" target="_blank" rel="noopener">Chiyu Wang</a>,
+                <a href="https://jiaw-z.github.io/" target="_blank" rel="noopener">Jiawei Zhang</a>,
+                <a href="https://scholar.google.com/citations?user=Lh4pk9wAAAAJ&amp;hl=en" target="_blank" rel="noopener">Zhaoxu Sun</a>,
+                <a href="https://scholar.google.com/citations?user=JGi4S0EAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Mu Xu</a>,
+                <a href="https://siyuanhuang.com/" target="_blank" rel="noopener">Siyuan Huang<sup>✉</sup></a>,
+                <a href="https://yixchen.github.io/" target="_blank" rel="noopener">Yixin Chen<sup>✉</sup></a>
+              </p>
+              <p><a href="https://fantasy-amap.github.io/GAD/" target="_blank" rel="noopener"><strong>Project</strong></a> /
+                <a href="https://arxiv.org/abs/2610.18779" target="_blank" rel="noopener"><strong>Paper</strong></a> /
+                <a href="https://github.com/Fantasy-AMAP/GAD" target="_blank" rel="noopener"><strong>Code</strong></a>
+              </p>
+              <p>Distills geometric correspondences into video attention to improve scene and object consistency without adding inference modules.</p>
+            </div>
+          </div>
+
           <div class="paper-box">
             <div class="paper-box-image">
               <div>
-                <div class="badge bg-muted">arXiv 2026</div>
+                <div class="badge bg-danger">ICLR 2027</div>
                 <img src="assets/images/longforcing.png" alt="LongForcing long-horizon world rollout examples">
               </div>
             </div>
             <div class="paper-box-text">
               <p><strong>LongForcing: Scaling Temporal Manifold Matching for Long-Horizon World Rollout</strong><br>
-                Ziyu Zhu*, Zhaoxu Sun*, Fan Jiang*, Mengchao Wang*,
-                <strong>Junfeng Ni</strong>, Ting-Bing Xu, Zhicheng Liu, Mu Xu
+                <a href="https://zhuziyu-edward.github.io/personal-page/" target="_blank" rel="noopener">Ziyu Zhu*</a>,
+                <a href="https://scholar.google.com/citations?user=Lh4pk9wAAAAJ&amp;hl=en" target="_blank" rel="noopener">Zhaoxu Sun*</a>,
+                <a href="https://frankjiang.github.io/" target="_blank" rel="noopener">Fan Jiang*</a>,
+                Mengchao Wang*,
+                <strong>Junfeng Ni</strong>,
+                Ting-Bing Xu,
+                Zhicheng Liu,
+                <a href="https://scholar.google.com/citations?user=JGi4S0EAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Mu Xu</a>
               </p>
               <p><a href="https://fantasy-amap.github.io/LongForcing/" target="_blank" rel="noopener"><strong>Project</strong></a> /
-                <a href="https://arxiv.org/abs/2610.18289" target="_blank" rel="noopener"><strong>Paper</strong></a>
+                <a href="https://arxiv.org/abs/2610.18289" target="_blank" rel="noopener"><strong>Paper</strong></a> /
+                <a href="https://github.com/Fantasy-AMAP/LongForcing" target="_blank" rel="noopener"><strong>Code</strong></a>
               </p>
               <p>Extends teacher supervision over longer self-generated rollouts to reduce drift in long-horizon video world models.</p>
             </div>
@@ -139,16 +180,23 @@
           <div class="paper-box">
             <div class="paper-box-image">
               <div>
-                <div class="badge bg-muted">arXiv 2026</div>
+                <div class="badge bg-danger">ICLR 2027</div>
                 <img src="assets/images/onela.png" alt="OneLA shared latent action interface across worlds">
               </div>
             </div>
             <div class="paper-box-text">
               <p><strong>OneLA: Learning Many Worlds from Latent Actions</strong><br>
-                Ziyu Zhu, Zhaoxu Sun, Fan Jiang, Chiyu Wang,
-                <strong>Junfeng Ni</strong>, Mu Xu
+                <a href="https://zhuziyu-edward.github.io/personal-page/" target="_blank" rel="noopener">Ziyu Zhu</a>,
+                <a href="https://scholar.google.com/citations?user=Lh4pk9wAAAAJ&amp;hl=en" target="_blank" rel="noopener">Zhaoxu Sun</a>,
+                <a href="https://frankjiang.github.io/" target="_blank" rel="noopener">Fan Jiang</a>,
+                <a href="https://scholar.google.com/citations?user=vsc_EroAAAAJ&amp;hl=en" target="_blank" rel="noopener">Chiyu Wang</a>,
+                <strong>Junfeng Ni</strong>,
+                <a href="https://scholar.google.com/citations?user=JGi4S0EAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener">Mu Xu</a>
               </p>
-              <p><a href="https://arxiv.org/abs/2610.20160" target="_blank" rel="noopener"><strong>Paper</strong></a></p>
+              <p><a href="https://fantasy-amap.github.io/OneLA/" target="_blank" rel="noopener"><strong>Project</strong></a> /
+                <a href="https://arxiv.org/abs/2610.20160" target="_blank" rel="noopener"><strong>Paper</strong></a> /
+                <a href="https://github.com/Fantasy-AMAP/OneLA" target="_blank" rel="noopener"><strong>Code</strong></a>
+              </p>
               <p>Learns a shared latent action interface from videos to support controllable world models across diverse domains.</p>
             </div>
           </div>
@@ -156,7 +204,7 @@
           <div class="paper-box">
             <div class="paper-box-image">
               <div>
-                <div class="badge bg-muted">arXiv 2025</div>
+                <div class="badge bg-danger">ICLR 2027</div>
                 <div class="paper-media has-video">
                   <img class="paper-image" src="assets/images/videoartgs.png" alt="VideoArtGS preview">
                   <video class="paper-video" muted autoplay loop playsinline preload="metadata" aria-label="VideoArtGS video preview">
@@ -183,8 +231,6 @@
               <p>Reconstructs high-fidelity digital twins of articulated objects from monocular video with motion-prior guidance and part-aware deformation.</p>
             </div>
           </div>
-
-          <h2 id="-publications">Publications</h2>
 
           <div class="paper-box paper-box-highlight">
             <div class="paper-box-image">
@@ -584,5 +630,22 @@
     </article>
   </div>
 
+  <script>
+    const gadVideo = document.querySelector('.gad-comparison video');
+    const gadPaper = gadVideo.closest('.paper-box');
+
+    gadPaper.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'mouse') gadVideo.play().catch(() => { gadVideo.hidden = true; });
+    });
+    gadVideo.addEventListener('playing', () => {
+      if (!gadVideo.paused) gadVideo.hidden = false;
+    });
+    gadPaper.addEventListener('pointerleave', (event) => {
+      if (event.pointerType !== 'mouse') return;
+      gadVideo.hidden = true;
+      gadVideo.pause();
+      gadVideo.currentTime = 0;
+    });
+  </script>
 </body>
 </html>

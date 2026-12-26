@@ -249,6 +249,56 @@ img {
   background: #f7f8f9;
 }
 
+.gad-comparison {
+  --label-gap: 0.25rem;
+}
+
+.gad-comparison video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.gad-comparison::before,
+.gad-comparison::after {
+  content: "";
+  z-index: 1;
+  position: absolute;
+  background: #fff;
+}
+
+.gad-comparison::before {
+  inset: 0 auto 0 50%;
+  width: 1px;
+}
+
+.gad-comparison::after {
+  inset: 50% 0 auto;
+  height: 1px;
+}
+
+.gad-label {
+  position: absolute;
+  bottom: var(--label-gap);
+  color: #fff;
+  background: rgb(15 23 42 / 85%);
+  border-radius: 3px;
+  left: var(--label-gap);
+  padding: 0 0.25rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.gad-top {
+  bottom: calc(50% + var(--label-gap));
+}
+
+.gad-ours {
+  left: calc(50% + var(--label-gap));
+  background: var(--tsinghua-purple);
+}
+
 .paper-media {
   position: relative;
   overflow: hidden;
